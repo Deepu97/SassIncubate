@@ -1,0 +1,199 @@
+{
+    "Parameter": {
+        "page_label": "",
+        "fields": [
+            {
+                "field_id": "enterpriseId",
+                "field_label": "Enterprise Id",
+                "field_value": "",
+                "field_mandatory": "",
+                "field_placeholder": "Select",
+                "field_option_src": {
+                    "field_option_check_local_storage": "true",
+                    "field_option_src_context": "",
+                    "field_option_src_critieria": "all",
+                    "field_option_label": "",
+                    "field_option_value": "",
+                    "field_select_all_label": "",
+                    "field_select_all_value": ""
+                },
+                "field_options": [
+                    {
+                        "label": "243213",
+                        "value": "243213"
+                    },
+                    {
+                        "label": "231312",
+                        "value": "231312"
+                    },
+                    {
+                        "label": "243211",
+                        "value": "243211"
+                    }
+                ],
+                "field_type": "select",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": ""
+            },
+            {
+                "field_id": "templateId",
+                "field_label": "Template Id",
+                "field_value": "",
+                "field_mandatory": "",
+                "field_placeholder": "Select",
+                "field_option_src": {
+                    "field_option_check_local_storage": "true",
+                    "field_option_src_context": "",
+                    "field_option_src_critieria": "all",
+                    "field_option_label": "",
+                    "field_option_value": "",
+                    "field_select_all_label": "",
+                    "field_select_all_value": ""
+                },
+                "field_options": [
+                    {
+                        "label": "243213",
+                        "value": "243213"
+                    },
+                    {
+                        "label": "231312",
+                        "value": "231312"
+                    },
+                    {
+                        "label": "243211",
+                        "value": "243211"
+                    }
+                ],
+                "field_type": "select",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": ""
+            },
+            {
+                "field_id": "startDate",
+                "field_label": "Start Date",
+                "field_mandatory": "",
+                "field_placeholder": "",
+                "field_type": "date",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "endDate",
+                "field_label": "End Date",
+                "field_mandatory": "",
+                "field_placeholder": "",
+                "field_type": "date",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "status",
+                "field_label": "Status",
+                "field_value": "",
+                "field_mandatory": "",
+                "field_placeholder": "Select",
+                "field_option_src": {
+                    "field_option_check_local_storage": "true",
+                    "field_option_src_context": "",
+                    "field_option_src_critieria": "all",
+                    "field_option_label": "",
+                    "field_option_value": "",
+                    "field_select_all_label": "",
+                    "field_select_all_value": ""
+                },
+                "field_options": [
+                    {
+                    "label": "Delivered",
+                    "value": "Delivered"
+                    },
+                    {
+                    "label": "Undelivered",
+                    "value": "Undelivered"
+                    },
+                    {
+                    "label": "Fails",
+                    "value": "Failds"
+                    }
+                ],
+                "field_type": "select",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": ""
+            }
+        ]
+    },
+    "xioFEConfig": {
+        "TabStyle": "SearchForm",
+        "actionName": "",
+        "createLink": "",
+        "viewLink": "",
+        "createButtonText": "",
+        "viewButtonText": "",
+        "paragraphText": "",
+        "sideImageData": {
+            "img_heading": "",
+            "img_paragraph": ""
+        }
+    }
+}

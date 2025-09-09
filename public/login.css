@@ -1,0 +1,26 @@
+.container_wrapper{
+    max-width: 1040px;
+    padding: 62px 100px 76px 99px;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #fff;
+    padding: 50px;
+    margin-top: 70px; 
+    border-radius: 8px;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.07);
+  border: solid 1px #e7e8ea;
+}
+.tac{
+    text-align: center;
+}
+.img_box img{
+    width: 291.3px;
+    height: 264.8px;
+    padding: 6.3px 55.7px 84.6px 9.6px;
+}
+.df{
+    display: flex;
+}
+.jcc{
+    justify-content: center;
+}

@@ -1,0 +1,96 @@
+{
+    "Parameter": {
+        "page_label": "",
+        "fields": [
+            {
+                "field_id": "title",
+                "field_label": "Metting Title",
+                "field_mandatory": "yes",
+                "field_placeholder": "",
+                "field_type": "text",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+             {
+                "field_id": "agenda",
+                "field_label": "Agenda",
+                "field_mandatory": "yes",
+                "field_placeholder": "",
+                "field_type": "multiline",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "comments",
+                "field_label": "Comments",
+                "field_mandatory": "",
+                "field_placeholder": "enter your comments",
+                "field_type": "multiline",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            }
+           
+        ]
+    },
+    "xioFEConfig": {
+        "TabStyle": "ColumnFormSeparator",
+        "actionName": "",
+        "createLink": "",
+        "viewLink": "",
+        "createButtonText": "",
+        "viewButtonText": "",
+        "paragraphText": "",
+        "sideImageData": {
+            "img_heading": "",
+            "img_paragraph": ""
+        }
+    }
+}

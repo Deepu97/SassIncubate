@@ -1,0 +1,135 @@
+{
+  "columns": [
+
+    {
+      "key": "2",
+      "title": "Enterprise Name",
+      "dataIndex": "senderID"
+    },
+    {
+      "key": "3",
+      "title": "API URL",
+      "dataIndex": "format"
+    },
+    {
+      "key": "4",
+      "title": "Payload",
+      "dataIndex": "type"
+    },
+    {
+      "key": "5",
+      "title": "Auth Header",
+      "dataIndex": "type"
+    },
+    {
+      "key": "6",
+      "title": "Username",
+      "dataIndex": "type"
+    },
+    {
+      "key": "7",
+      "title": "Auth URL",
+      "dataIndex": "type"
+    },
+    {
+      "key": "8",
+      "title": "Response Success",
+      "dataIndex": "type"
+    },
+    {
+      "key": "9",
+      "title": "Status",
+      "dataIndex": "status",
+      "statuses": [
+        {
+          "status": "Active",
+          "style": {
+            "color": "#118D57",
+            "backgroundColor": "#22c55e29"
+          }
+        },
+        {
+          "status": "Pending",
+          "style": {
+            "color": "#B76E00",
+            "backgroundColor": "#ff470029"
+          }
+        },
+        {
+          "status": "Inactive",
+          "style": {
+            "color": "#B71D18",
+            "backgroundColor": "#ff563029"
+          }
+        }
+      ]
+    },
+    {
+      "key": "10",
+      "title": "Created at",
+      "dataIndex": "creationdatetime"
+    }
+  ],
+  "actions": [
+    {
+      "status": "Edit",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/edit",
+        "method": "PUT",
+        "tooltip": "Edit this record",
+        "icon": "edit"
+      },
+      "style": {
+        "color": "#1976D2",
+        "backgroundColor": "#E3F2FD"
+      }
+    },
+    {
+      "status": "Delete",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/delete",
+        "method": "DELETE",
+        "confirmation": {
+          "message": "Are you sure you want to delete this record?",
+          "required": true
+        },
+        "tooltip": "Delete this record",
+        "icon": "delete"
+      }
+    },
+    {
+      "status": "Inactive",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/inactive",
+        "method": "PATCH",
+        "tooltip": "Mark as inactive",
+        "icon": "block"
+      }
+    },
+    {
+      "status": "View",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/view",
+        "method": "GET",
+        "tooltip": "View details",
+        "icon": "view"
+      }
+    }
+  ],
+  "config": {
+    "id": "id",
+    "apiContextSave": "enterprise",
+    "apiContextSearch": "",
+    "contextHeading": "Enterprise",
+    "deleteFlow": {
+      "contextHeading": "",
+      "auth": false,
+      "apiContext": "",
+      "deleteType": "single"
+    }
+  }
+}

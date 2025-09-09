@@ -1,0 +1,327 @@
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  
+  .main {
+    flex-wrap: wrap;
+    align-items: stretch;
+    width: 100%;
+    /* padding: 20px; */
+  }
+  
+  .flex {
+    gap: 20px 30px;
+    display: grid;
+    padding: 0;
+    justify-content: space-between;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .flex_card {
+    flex: 1;
+    /* max-width: 304px; */
+    max-width: 244px;
+    display: flex;
+    margin-right: 32px;
+  }
+  .nested-cards{
+    display:none;
+  }
+  .nodata {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .nodata .box {
+    border: 1px solid #c5c8cc;
+    padding: 18px 30px;
+    background-color: #fff;
+    border-radius: 10px;
+  }
+  
+  .nodata .box img {
+    width: 370px;
+    height: 300px;
+  }
+  
+  .nodata .box svg {
+    font-size: 150px;
+    color: #e80060;
+  }
+  
+  .nodata .box h3 {
+    color: #00b091;
+  }
+  
+  .nodata .box p {
+    font-weight: 600;
+  }
+  
+  .nodata .box .asbtn {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .recipe-card {
+    background: #fff;
+    border: 1px solid #A0AFB2;
+    border-radius: 5px;
+    /* min-width: 235px; */
+    padding: 10px;
+    width: 100%;
+    transition: all .4s;
+    position: relative;
+  }
+  
+  /* .flex:not(:last-of-type){
+      margin-right: 32px;
+    } */
+  .recipe-card .active {
+    padding: 0 0 8px;
+  }
+  
+  .recipe-card aside {
+    position: relative;
+  
+  }
+  
+  .recipe-card aside img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    height: 110px;
+  }
+  
+  .recipe-card aside .firstLeter {
+    margin-left: auto;
+    margin-right: auto;
+    width: 92px;
+    height: 92px;
+    background: #00b091;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+  }
+  
+  .recipe-card aside .firstLeter h1 {
+    margin: 0;
+  }
+  
+  .mt aside img {
+    margin-top: 40px;
+  }
+  
+  .actonbtn {
+    background: #E6F0F2;
+    border: 1px solid #e1e4e4;
+    display: inline-block;
+    position: absolute;
+    /* height: 38px; */
+    padding: 3px;
+    border-radius: 3px;
+    /* line-height: 4.0625em; */
+    text-align: center;
+    width: 100px;
+    right: -10px;
+    top: -2px;
+  }
+  
+  .actonbtn svg {
+    width: 30px;
+    height: 38px;
+  }
+  
+  .actonbtn svg:hover {
+    background: #c1c6cdb5;
+    border-radius: 50%;
+    width: 30px;
+    height: 38px;
+  }
+  
+  .recipe-card .active .button {
+    background: #cde9e4;
+    border: 1px solid #25b284;
+    display: flex;
+    position: absolute;
+    top: 6px;
+    right: -18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 100%;
+    line-height: 4.0625em;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .recipe-card .active .button img {
+    width: 70%;
+    height: 70%;
+  }
+  
+  .recipe-card .active .button p {
+    position: absolute;
+    top: -25px;
+    left: 29%;
+    color: white;
+    font-weight: 300;
+    font-size: 12px;
+  }
+  
+  .recipe-card aside .bton {
+    background: #26AD8D;
+    border: 1px solid #707070;
+    display: inline-block;
+    position: absolute;
+    top: -18%;
+    right: -15%;
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    line-height: 4.0625em;
+    text-align: center;
+  }
+  
+  .recipe-card aside .bton2 {
+    background: #D12469;
+    /* border: 1px solid #707070; */
+    display: inline-block;
+    position: absolute;
+    top: -18%;
+    right: -15%;
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    line-height: 4.0625em;
+    text-align: center;
+  }
+  
+  .recipe-card article {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  
+  .recipe-card article div {
+    border-bottom: 2px solid #25b284;
+    margin-top: 5px;
+    width: 48px;
+  }
+  
+  .recipe-card article h3 {
+    font-size: 14px;
+    color: #000;
+    font-weight: 400;
+    margin-bottom: 6px;
+    margin-top: 10px;
+  }
+  
+  .recipe-card article p {
+  
+    font-weight: 400;
+    font-size: 12px;
+    font-family: Arial;
+    color: #697381;
+    margin: 12px 0 0 0;
+  }
+  
+  .recipe-card .active-icon {
+    color: #25b284;
+    width: 80px;
+    cursor: pointer;
+    display: flex;
+    padding: 3px 10px;
+    font-size: 12px;
+    transition: all .3s;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    border-radius: 24px;
+    background-color: #cde9e4;
+    justify-content: center;
+  }
+  
+  .recipe-card .active-icon span {
+    background-color: #28dcb2;
+    width: 8px;
+    height: 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+  }
+  
+  .recipe-card .active-icon1 {
+    color: #3b3939;
+    width: 115px;
+    cursor: pointer;
+    display: flex;
+    padding: 3px 10px;
+    font-size: 12px;
+    transition: all .3s;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    border-radius: 24px;
+    background-color: #bcbcbc;
+    justify-content: center;
+  }
+  
+  .recipe-card .active-icon1 span {
+    background-color: #3b3939;
+    width: 8px;
+    height: 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+  }
+  
+  .recipe-card:hover {
+    /* border: 1px solid #2da0da; */
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    transform: translateY(-2px) scale(1.01);
+  }
+
+  @media only screen and (max-width: 1200px) {
+    .flex {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  @media only screen and (max-width: 1000px) {
+    .flex {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  @media only screen and (max-width: 800px) {
+    .flex {
+      gap: 20px 20px;
+      display: grid;
+      padding: 0;
+      justify-content: space-between;
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    /* .main {
+      width: 94%;
+    } */
+    .recipe-card .active .button {
+      right: -16px;
+      width: 32px;
+      height: 32px;
+    }
+  }
+  
+  @media only screen and (max-width: 600px) {
+    .flex {
+      gap: 20px 20px;
+      display: grid;
+      padding: 0;
+      justify-content: space-between;
+      grid-template-columns: repeat(1, 1fr);
+    }
+    /* .main {
+      width: 90%;
+    } */
+  }

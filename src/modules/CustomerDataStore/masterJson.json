@@ -1,0 +1,198 @@
+{
+    "Parameter": {
+        "page_label": "",
+        "fields": [
+            {
+                "field_id": "name",
+                "field_label": "Name",
+                "field_mandatory": "yes",
+                "field_placeholder": "",
+                "field_type": "text",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "mobile",
+                "field_label": "Mobile Number",
+                "field_mandatory": "yes",
+                "field_placeholder": "",
+                "field_type": "text",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "Number",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "email",
+                "field_label": "Email ID",
+                "field_mandatory": "",
+                "field_placeholder": "",
+                "field_type": "email",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            },
+            {
+                "field_id": "rcs",
+                "field_label": "RCS",
+                "field_value": "",
+                "field_mandatory": "",
+                "field_placeholder": "Select",
+                "field_option_src": {
+                    "field_option_check_local_storage": "true",
+                    "field_option_src_context": "",
+                    "field_option_src_critieria": "all",
+                    "field_option_label": "",
+                    "field_option_value": "",
+                    "field_select_all_label": "",
+                    "field_select_all_value": ""
+                },
+                "field_options": [
+                    {
+                        "label": "Yes",
+                        "value": "Yes"
+                    },
+                    {
+                        "label": "No",
+                        "value": "No"
+                    }
+                ],
+                "field_type": "select",
+                 "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": ""
+            },
+            {
+                "field_id": "whatsapp",
+                "field_label": "Whatsapp",
+                "field_value": "",
+                "field_mandatory": "",
+                "field_placeholder": "Select",
+                "field_option_src": {
+                    "field_option_check_local_storage": "true",
+                    "field_option_src_context": "",
+                    "field_option_src_critieria": "all",
+                    "field_option_label": "",
+                    "field_option_value": "",
+                    "field_select_all_label": "",
+                    "field_select_all_value": ""
+                },
+                "field_options": [
+                    {
+                        "label": "Yes",
+                        "value": "Yes"
+                    },
+                    {
+                        "label": "No",
+                        "value": "No"
+                    }
+                ],
+                "field_type": "select",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": ""
+            },
+            {
+                "field_id": "tags",
+                "field_label": "Tags",
+                "field_mandatory": "yes",
+                "field_placeholder": "",
+                "field_type": "text",
+                "field_value": "",
+                "field_disabled_Edit": "no",
+                "field_default_value": "",
+                "field_disabled": "",
+                "field_minlength": "",
+                "field_maxlength": "",
+                "field_minvalue": "",
+                "field_maxvalue": "",
+                "field_value_type": "",
+                "field_on_blur": "",
+                "field_error_msg_required": "",
+                "field_error_msg_minlength": "",
+                "field_error_msg_maxlength": "",
+                "field_error_msg_minvalue": "",
+                "field_error_msg_maxvalue": "",
+                "field_error_msg_uq": "",
+                "field_unique": "no",
+                "field_apipath": ""
+            }
+        ]
+    },
+    "xioFEConfig": {
+        "TabStyle": "ColumnFormSeparator",
+        "actionName": "",
+        "createLink": "",
+        "viewLink": "",
+        "createButtonText": "",
+        "viewButtonText": "",
+        "paragraphText": "",
+        "sideImageData": {
+            "img_heading": "",
+            "img_paragraph": ""
+        }
+    }
+}

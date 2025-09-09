@@ -1,0 +1,109 @@
+{
+  "columns": [
+    {
+      "key": "1",
+      "title": "Header Name",
+      "dataIndex": "templateName"
+    },
+    {
+      "key": "2",
+      "title": "Remarks",
+      "dataIndex": "templateContent"
+    },
+    {
+      "key": "3",
+      "title": "Create at",
+      "dataIndex": "date"
+    },
+    {
+      "key": "4",
+      "title": "Status",
+      "dataIndex": "status",
+      "statuses": [
+        {
+          "status": "Approved",
+          "style": {
+            "color": "#118D57",
+            "backgroundColor": "#22c55e29"
+          }
+        },
+        {
+          "status": "New",
+          "style": {
+            "color": "#B76E00",
+            "backgroundColor": "#ff470029"
+          }
+        },
+        {
+          "status": "Rejected",
+          "style": {
+            "color": "#B71D18",
+            "backgroundColor": "#ff563029"
+          }
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "status": "Edit",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/edit",
+        "method": "PUT",
+        "tooltip": "Edit this record",
+        "icon": "edit"
+      },
+      "style": {
+        "color": "#1976D2",
+        "backgroundColor": "#E3F2FD"
+      }
+    },
+    {
+      "status": "Delete",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/delete",
+        "method": "DELETE",
+        "confirmation": {
+          "message": "Are you sure you want to delete this record?",
+          "required": true
+        },
+        "tooltip": "Delete this record",
+        "icon": "delete"
+      }
+    },
+    {
+      "status": "Inactive",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/inactive",
+        "method": "PATCH",
+        "tooltip": "Mark as inactive",
+        "icon": "block"
+      }
+    },
+    {
+      "status": "View",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/view",
+        "method": "GET",
+        "tooltip": "View details",
+        "icon": "view"
+      }
+    }
+  ],
+  "config": {
+    "id": "id",
+    "apiContextSave": "consent-template",
+    "apiContextSearch": "",
+    "contextHeading": "Header",
+    "deleteFlow": {
+      "contextHeading": "",
+      "auth": false,
+      "apiContext": "",
+      "deleteType": "single"
+    }
+  }
+}

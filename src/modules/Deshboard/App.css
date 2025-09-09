@@ -1,0 +1,364 @@
+.app-bg {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.balance-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.custom-btn {
+  background-color: #f3f4f6;
+  border: none;
+  color: #111;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.info-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: none;
+  background-color: #f9fafb;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 16px;
+}
+
+.circle-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-brown {
+  background-color: #5f3d1e !important;
+}
+
+.badge-green {
+  background-color: #dcfce7;
+  color: #16a34a;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.badge-red {
+  background-color: #fee2e2;
+  color: #dc2626;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.credit-card {
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1f1f2f, #29293f);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Graph card styling */
+.graph-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  border: none;
+}
+
+/* Tooltip styling */
+.custom-tooltip {
+  background: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.custom-tooltip .month {
+  font-weight: 600;
+  color: #111;
+  font-size: 14px;
+}
+
+.custom-tooltip .value {
+  font-size: 14px;
+  color: #0f766e;
+  font-weight: bold;
+}
+
+.quick-transfer-card {
+  border-radius: 20px;
+  background-color: #f9fafb;
+  border: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.avatar-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: transform 0.2s;
+}
+
+.avatar-img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.arrow-icon {
+  font-size: 20px;
+  color: #999;
+  cursor: pointer;
+}
+
+.transfer-btn {
+  background-color: #111827;
+  border: none;
+  padding: 10px 0;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+
+.filter-btn {
+  background: #f1f5f9;
+  border-radius: 12px;
+  font-weight: 500;
+  padding: 5px 15px;
+  border: none;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  margin: 0 auto 6px;
+  border-radius: 50%;
+}
+.dot-green {
+  background-color: #064e3b;
+}
+.dot-yellow {
+  background-color: #eab308;
+}
+.dot-cyan {
+  background-color: #06b6d4;
+}
+
+.graph-card .recharts-polar-angle-axis-tick-value {
+  font-size: 12px;
+  fill: #333;
+}
+
+.graph-card .recharts-default-tooltip {
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.card {
+  border-radius: 16px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.06);
+}
+
+.recharts-polar-angle-axis-tick-value {
+  font-size: 12px;
+  fill: #555;
+}
+
+.table thead th {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.4em 0.7em;
+  border-radius: 12px;
+}
+
+.contacts-card {
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-avatar {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.invite-container {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.invite-header {
+  margin-bottom: 15px;
+}
+
+.invite-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0;
+  line-height: 1.2;
+}
+
+.invite-subtitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.reward-amount {
+  font-size: 48px;
+  font-weight: bold;
+  color: #28a745;
+  margin: 20px 0;
+}
+
+.invite-description {
+  color: #6c757d;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+.invite-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.email-input {
+  padding: 10px 15px;
+  border-radius: 4px;
+  border: 1px solid #ced4da;
+}
+
+.invite-button {
+  padding: 10px;
+  font-weight: bold;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.invite-button:hover {
+  background-color: #0069d9;
+}
+
+.booking-stats-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.stat-card .card-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-title {
+  color: #6c757d;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #212529;
+}
+
+.stat-change {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.stat-change.positive {
+  color: #28a745;
+}
+
+.stat-change.negative {
+  color: #dc3545;
+}
+
+/* Total Income Card Styling */
+.card.p-3:first-child {
+  background: linear-gradient(135deg, #0f4c75, #1b262c);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Line chart line color override */
+.recharts-line {
+  stroke: #00ffb3 !important;
+}
+
+/* Booked Card Styling */
+.card.p-3:nth-child(2) {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Progress Bars */
+.progress {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #e9ecef;
+  margin-top: 5px;
+}
+
+/* Custom progress colors */
+.progress-bar.bg-warning {
+  background-color: #ffc107 !important;
+}
+.progress-bar.bg-danger {
+  background-color: #ff4d4f !important;
+}
+.progress-bar.bg-success {
+  background-color: #52c41a !important;
+}
+
+/* Bottom Cards Styling */
+.card.text-center {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+}
+
+.card.text-center h6 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}

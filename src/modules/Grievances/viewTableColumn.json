@@ -1,0 +1,56 @@
+
+
+{
+  "columns": [
+
+    {
+      "key": "2",
+      "title": "Subject",
+      "dataIndex": "subject"
+    },
+    {
+      "key": "3",
+      "title": "Status",
+      "dataIndex": "status"
+    },
+    {
+      "key": "4",
+      "title": "Last Update",
+      "dataIndex": "lastUpdate"
+    }
+   
+   
+   
+   
+    
+  ],
+  "actions": [
+    {
+      "status": "Details",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/edit",
+        "method": "PUT",
+        "tooltip": "Edit this record",
+        "icon": "edit"
+      },
+      "style": {
+        "color": "#1976D2",
+        "backgroundColor": "#E3F2FD"
+      }
+    }
+   
+  ],
+  "config": {
+    "id": "id",
+    "apiContextSave": "enterprise",
+    "apiContextSearch": "",
+    "contextHeading": "Grievances",
+    "deleteFlow": {
+      "contextHeading": "",
+      "auth": false,
+      "apiContext": "",
+      "deleteType": "single"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "columns": [
+
+    {
+      "key": "1",
+      "title": "Query & TicketId",
+      "dataIndex": "Query"
+    },
+     {
+      "key": "2",
+      "title": "Created By",
+      "dataIndex": "createdby"
+    },
+     {
+      "key": "3",
+      "title": "Category",
+      "dataIndex": "category"
+    },
+    {
+      "key":"4",
+      "title": "Assigned To",
+      "dataIndex": "assignedTo"
+    },
+      {
+      "key":"4",
+      "title": "Severity",
+      "dataIndex": "severity"
+    }
+   
+  ],
+  "actions": [
+    {
+      "status": "Edit",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/edit",
+        "method": "PUT",
+        "tooltip": "Edit this record",
+        "icon": "edit"
+      },
+      "style": {
+        "color": "#1976D2",
+        "backgroundColor": "#E3F2FD"
+      }
+    },
+    {
+      "status": "Delete",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/delete",
+        "method": "DELETE",
+        "confirmation": {
+          "message": "Are you sure you want to delete this record?",
+          "required": true
+        },
+        "tooltip": "Delete this record",
+        "icon": "delete"
+      }
+    },
+    {
+      "status": "Inactive",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/inactive",
+        "method": "PATCH",
+        "tooltip": "Mark as inactive",
+        "icon": "block"
+      }
+    },
+    {
+      "status": "View",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/view",
+        "method": "GET",
+        "tooltip": "View details",
+        "icon": "view"
+      }
+    }
+  ],
+  "config": {
+    "id": "id",
+    "apiContextSave": "enterprise",
+    "apiContextSearch": "",
+    "contextHeading": "Grievence",
+    "deleteFlow": {
+      "contextHeading": "",
+      "auth": false,
+      "apiContext": "",
+      "deleteType": "single"
+    }
+  }
+}

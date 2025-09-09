@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "imageUrl": "https://via.placeholder.com/100x100.png?text=Logo",
+    "title": "SINE startup 1",
+    "subtitle": "ICONN NINJA : NEC business challenge",
+    "program": "Test Incubation Program",
+    "tags": ["MVP or PO...", "Friends &..."],
+    "gridColumn": "span 1",
+    "gridRow": "span 1"
+  }
+]

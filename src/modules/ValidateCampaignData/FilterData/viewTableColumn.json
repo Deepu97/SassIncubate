@@ -1,0 +1,143 @@
+{
+  "columns": [
+    {
+      "key": "1",
+      "title": "Name",
+      "dataIndex": "name"
+    },
+    {
+      "key": "2",
+      "title": "Mobile",
+      "dataIndex": "mobile"
+    },
+    {
+      "key": "3",
+      "title": "Email",
+      "dataIndex": "email"
+    },
+    {
+      "key": "4",
+      "title": "Whatsapp",
+      "dataIndex": "whatsapp"
+    },
+    {
+      "key": "5",
+      "title": "RCS",
+      "dataIndex": "rcs"
+    },
+    {
+      "key": "6",
+      "title": "Date",
+      "dataIndex": "date"
+    },
+    {
+      "key": "7",
+      "title": "Status",
+      "dataIndex": "status",
+      "statuses": [
+        {
+          "status": "Active",
+          "style": {
+            "color": "#118D57",
+            "backgroundColor": "#22c55e29"
+          }
+        },
+        {
+          "status": "Pending",
+          "style": {
+            "color": "#B76E00",
+            "backgroundColor": "#ff470029"
+          }
+        },
+        {
+          "status": "Inactive",
+          "style": {
+            "color": "#B71D18",
+            "backgroundColor": "#ff563029"
+          }
+        }
+      ]
+    },
+    {
+      "key": "8",
+      "title": "Tags",
+      "dataIndex": "tags"
+    }
+  ],
+  "actions": [
+    {
+      "status": "Edit",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/edit",
+        "method": "PUT",
+        "tooltip": "Edit this record",
+        "icon": "edit"
+      },
+      "style": {
+        "color": "#1976D2",
+        "backgroundColor": "#E3F2FD"
+      }
+    },
+    {
+      "status": "Delete",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/delete",
+        "method": "DELETE",
+        "confirmation": {
+          "message": "Are you sure you want to delete this record?",
+          "required": true
+        },
+        "tooltip": "Delete this record",
+        "icon": "delete"
+      }
+    },
+    {
+      "status": "Download",
+      "auth": true,
+      "config": {
+        "apiPath": "/api/download",
+        "method": "DELETE",
+        "confirmation": {
+          "message": "Are you sure you want to delete this record?",
+          "required": true
+        },
+        "tooltip": "Delete this record",
+        "icon": "download"
+      }
+    },
+    {
+      "status": "Inactive",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/inactive",
+        "method": "PATCH",
+        "tooltip": "Mark as inactive",
+        "icon": "block"
+      }
+    },
+    {
+      "status": "View",
+      "auth": false,
+      "config": {
+        "apiPath": "/api/view",
+        "method": "GET",
+        "tooltip": "View details",
+        "icon": "view"
+      }
+    }
+  ],
+  "config": {
+    "id": "id",
+    "apiContextSave": "preference-template",
+    "apiContextSearch": "",
+    "contextHeading": "View Consent Data",
+    "deleteFlow": {
+      "contextHeading": "",
+      "auth": false,
+      "apiContext": "",
+      "deleteType": "single"
+    }
+  }
+}

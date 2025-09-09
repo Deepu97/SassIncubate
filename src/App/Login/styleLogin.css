@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-main{
+    width: 100%;
+}
+.login-heading{
+    margin-bottom: 30px;
+    gap: 10px;
+    display: flex;
+    white-space: pre-line;
+    flex-direction: column;
+}
+
+.login-form{
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.forget{
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 1.57143;
+    text-decoration: none;
+    color: inherit;
+    align-self: flex-end;
+}
